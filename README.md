@@ -170,10 +170,6 @@ Screenshots are not included yet. Add terminal or demo screenshots to a future `
 - Support incremental embedding updates for newly added videos.
 - Store large embeddings and media artifacts with Git LFS or external storage.
 
-## License
-
-This project is licensed under the MIT License.
-
 ## Author
 
 Harsh Pal
