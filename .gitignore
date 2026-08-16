@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# Local environment
+.env
+.env.*
+
+# Generated media and runtime outputs
+audios/*
+videos/*
+!audios/.gitkeep
+!videos/.gitkeep
+prompt.txt
+response.txt
+embeddings_backup.joblib
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
